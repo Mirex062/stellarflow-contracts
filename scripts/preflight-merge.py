@@ -40,6 +40,8 @@ import sys
 from typing import Any, Optional
 
 
+import utils.transport
+import utils.session
 # --- configuration ----------------------------------------------------------
 
 DEFAULT_REPO = "StellarFlow-Network/stellarflow-contracts"
